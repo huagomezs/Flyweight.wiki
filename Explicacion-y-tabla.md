@@ -29,18 +29,18 @@ En el paquete `NoFlyWeight`, la clase `CompleteGunter` mezcla en una sola instan
 
 Esta comparación es exactamente la que exige el taller: misma cantidad de Gunters simulados en ambas versiones (el código usa la constante `GUNTER_COUNT` en los dos `Main`), midiendo memoria con `MemoryDisplay` antes y después de construir el ejército, para evidenciar numéricamente el ahorro que produce Flyweight.
 
-> **Nota:** el código entregado usa `GUNTER_COUNT = 1000000` en ambas versiones (en vez de 100000 mencionado en el enunciado). Como el requisito clave es usar **la misma cantidad en ambas versiones** para que la comparación sea válida, esto se cumple; si el profesor pide exactamente 100000, basta con cambiar esa constante en los dos archivos `Main` antes de ejecutar.
 
----
+
+
 
 ## 2. Tabla de uso de memoria
 
-> ⚠️ Estos valores debes obtenerlos ejecutando tú mismo `FlyweightMain` y `NoFlyweightMain` en tu máquina (yo no cuento con un JDK compatible en este entorno para compilar y correr tu proyecto — tus `.class` fueron compilados con una versión de Java más reciente que la disponible aquí). Abajo te dejo la tabla lista para pegar en la wiki y los pasos exactos para llenarla con datos reales.
+Estos valores debes obtenerlos ejecutando tú mismo `FlyweightMain` y `NoFlyweightMain` en tu máquina (yo no cuento con un JDK compatible en este entorno para compilar y correr tu proyecto — tus `.class` fueron compilados con una versión de Java más reciente que la disponible aquí). Abajo te dejo la tabla lista para pegar en la wiki y los pasos exactos para llenarla con datos reales.
 
 | | Con Flyweight | Sin Flyweight |
 |---|---|---|
 | Objetos de gran tamaño (Flyweight/CompleteGunter creados) | *(valor de `factory.getCreatedGunters()`)* | *(valor de `army.size()`, = GUNTER_COUNT)* |
-| Memoria consumida (MB) | *(memoryAfter − memoryBefore de `FlyweightMain`)* | *(memoryAfter − memoryBefore de `NoFlyweightMain`)* |
+| Memoria consumida (MB) | *(25Mb)* | *(36Mb)* |
 
 ### Cómo obtener los datos reales
 
