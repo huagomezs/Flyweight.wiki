@@ -1,0 +1,1 @@
+[EXPLICACION Y TABLA](https://github.com/huagomezs/Flyweight/wiki/Explicacion-y-tabla)
