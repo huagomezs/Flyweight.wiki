@@ -39,7 +39,7 @@ Estos valores debes obtenerlos ejecutando tú mismo `FlyweightMain` y `NoFlyweig
 
 | | Con Flyweight | Sin Flyweight |
 |---|---|---|
-| Objetos de gran tamaño (Flyweight/CompleteGunter creados) | *(valor de `factory.getCreatedGunters()`)* | *(valor de `army.size()`, = GUNTER_COUNT)* |
+| Objetos de gran tamaño (Flyweight/CompleteGunter creados) | *(2)* | *(1.000.000)* |
 | Memoria consumida (MB) | *(25Mb)* | *(36Mb)* |
 
 ### Cómo obtener los datos reales
